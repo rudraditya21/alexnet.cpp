@@ -8,6 +8,10 @@ A from-scratch C++17 implementation of AlexNet inference using plain tensors and
 - `src/`: implementation files and demo entry point (`main.cpp`)
 - `CMakeLists.txt`: build configuration
 
+## AlexNet Architecture
+
+![AlexNet architecture](assets/image.png)
+
 ## Build
 
 ### Prerequisites
