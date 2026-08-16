@@ -2,12 +2,6 @@
 
 A from-scratch C++17 implementation of AlexNet inference using plain tensors and custom layer implementations (`Conv2D`, `ReLU`, `LRN`, `MaxPool2D`, `Linear`, `Dropout`, `Softmax`).
 
-## Project Layout
-
-- `include/`: layer/model/tensor headers and configuration constants
-- `src/`: implementation files and demo entry point (`main.cpp`)
-- `CMakeLists.txt`: build configuration
-
 ## AlexNet Architecture
 
 ![AlexNet architecture](assets/image.png)
@@ -18,6 +12,7 @@ A from-scratch C++17 implementation of AlexNet inference using plain tensors and
 
 - CMake 3.16 or newer
 - C++17-compatible compiler (AppleClang/Clang/GCC)
+- OpenMP runtime and compiler support are optional; the project falls back to the built-in thread-based backend when OpenMP is unavailable
 
 ### Commands
 
