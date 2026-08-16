@@ -11,7 +11,7 @@ class Dropout
 public:
     Dropout(float probability, std::uint32_t seed);
 
-    Tensor forward(const Tensor &input, bool traning) const;
+    Tensor forward(const Tensor &input, bool training) const;
 
 private:
     float probability_;
