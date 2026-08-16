@@ -5,6 +5,7 @@
 
 #include "alexnet.h"
 #include "config.h"
+#include "softmax.h"
 #include "tensor.h"
 
 int main()
@@ -23,7 +24,8 @@ int main()
         }
 
         const Tensor logits = model.forward(input);
-        const Tensor probs = model.predict_proba(input);
+        Softmax softmax;
+        const Tensor probs = softmax.forward(logits);
 
         std::cout << "Logits shape: [" << logits.dim(AXIS_N) << ", "
                   << logits.dim(AXIS_F)
